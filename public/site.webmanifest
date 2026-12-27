@@ -1,0 +1,30 @@
+{
+ "name": "The Listening Archive",
+ "short_name": "Archive",
+ "description": "Every song you have ever played, in a record shop of your own.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#3A2417",
+ "theme_color": "#3A2417",
+ "lang": "en-GB",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

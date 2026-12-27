@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.netlify/
+__pycache__/
+*.pyc
+.DS_Store
+.env*
+
+# never put anybody's listening history in here
+*.zip
+*.archive
